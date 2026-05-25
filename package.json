@@ -1,0 +1,12 @@
+{
+  "name": "build-battle-arena",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A browser build-and-shoot arena with multiplayer rooms and bot mode.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
